@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Agentix AI">
+  <rect width="256" height="256" rx="20" fill="#fff"/>
+  <path fill="#080b0f" d="M108 36h36l64 170h-41l-41-103-23 54H64L108 36Z"/>
+  <path fill="#16b9f4" d="M56 166h76l-17 41H39l17-41Z"/>
+</svg>
